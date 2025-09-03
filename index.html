@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Rashiii</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background-color: black;
+      overflow: hidden;
+      color: white;
+    }
+    .section {
+      display: none;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      height: 100vh;
+      padding: 20px;
+      flex-direction: column;
+      animation: fadeIn 1s;
+    }
+    .active {
+      display: flex;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 18px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+    }
+
+    .popup {
+      background-color: lightblue;
+      color: black;
+      padding: 20px;
+      border-radius: 10px;
+    }
+    .popup input {
+      padding: 10px;
+      border: 2px solid lightblue;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+    .dancer {
+      width: 150px;
+      height: 150px;
+      animation: dance 1s infinite alternate;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0; transform: scale(0.9);}
+      to {opacity: 1; transform: scale(1);}
+    }
+    @keyframes dance {
+      0% { transform: rotate(-15deg); }
+      100% { transform: rotate(15deg); }
+    }
+        .circle-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+  </style>
+</head>
+<body > <audio id="bgMusic" autoplay loop>
+  <source src="happy-birthday-357371.mp3" type="audio/mpeg">
+  Your browser does not support the audio tag.
+</audio> 
+
+
+  <div id="step1" class="section active">
+    <img src="gift.png" alt="Gift" width="300" >
+    <h1>Click the Gift!</h1>
+    <button onclick="nextStep()">Open</button>
+  </div>
+
+  <div id="step2" class="section">
+    <div class="popup">
+      <p>Enter Your Name</p>
+      <input type="text" id="nameInput" placeholder=" ">
+      <button onclick="nextStepWithName()">OK</button>
+    </div>
+  </div>
+
+  <div id="step3" class="section">
+    <img src="cute-mocha.gif" class="dancer circle-img" alt="Dancer">
+
+    <h2 id="haiText">Hai,  ✨✨</h2>
+    <div style="background:black; padding:20px; border-bottom-left-radius:10px; border-top-right-radius: 10px; border: 1px solid white;">
+      <p>I have something for you ⚡❤</p>
+      <button onclick="nextStep()">Continue</button>
+    </div>
+  </div>
+
+ <div id="step4" class="section">
+  <h2>Click 4 LOVE below! 😉❤</h2>
+  <div id="hearts" style="font-size: 40px; cursor: pointer;">
+    <span onclick="heartClicked(1)">❤</span>
+    <span onclick="heartClicked(2)">❤</span>
+    <span onclick="heartClicked(3)">❤</span>
+    <span onclick="heartClicked(4)">❤</span>
+  </div>
+</div>
+
+  <div id="step5" class="section">
+    <h2>Wait...</h2>
+    <img src="wait.gif" class="dancer circle-img">
+    <button onclick="nextStep()">Next</button>
+  </div>
+
+  <div id="step6" class="section">
+     <img src="winking-animated-bear-5ggusjylzd25nk5r.gif" class="dancer circle-img">
+      <h2 id="haiText">Hai, girl✨✨</h2>
+      <div style="background:black; padding:20px; border-bottom-left-radius:10px; border-top-right-radius: 10px; border: 1px solid white;">
+
+    <h2>Someone's having a birthday 🥳</h2>
+    <button onclick="nextStep()">Next</button>
+  </div>
+  </div>
+
+  <div id="step7" class="section">
+    <img src="cute-bear.gif" class="dancer circle-img">
+    <h2>Happy Birthday, <span id="nameSpan">Rashiii</span></h2>
+    <div style="background:black; padding:20px; border-bottom-left-radius:10px; border-top-right-radius: 10px; border: 1px solid white;">
+    <p>Getting older, hehe ><br>Hope you live long so you can treat me every year ❤<br>Stay healthy always!</p></div>
+    <button onclick="nextStep()">Continue</button>
+  </div>
+
+  <div id="step8" class="section">
+    <img src="dance.gif" class="dancer circle-img">
+    <div style="background:rgb(241, 231, 231); padding:20px; border-bottom-left-radius:10px; border-top-right-radius: 10px; border: 1px solid rgb(10, 9, 9);">
+    <h2 style="color: black;">Do you want a gift? 💝</h2>
+    <button onclick="nextStep()" style="background-color: black; color: white;">Yes</button>
+    <button onclick="nextStep()" style="background-color: black; color: white;">No</button>
+  </div>
+  </div>
+  
+
+  <div id="step9" class="section">
+     <img src="withour-background.gif" class="dancer circle-img">
+     <div style="background:rgb(241, 231, 231); padding:20px; border-bottom-left-radius:10px; border-top-right-radius: 10px; border: 1px solid rgb(10, 9, 9);">
+    <h2 style="color: black;">Alright, if you don't want to 😊</h2>
+    <p style="color: black;">Stay healthy always!</p>
+    <button onclick="nextStep()" style="background-color: black; color: #f8eded;">Next</button>
+  </div>
+  </div>
+
+  <div id="step10" class="section">
+    <img src="bear-panda-dance-tobi.gif" class="dancer circle-img">
+     <div style="background:black; padding:20px; border-bottom-left-radius:10px; border-top-right-radius: 10px; border: 1px solid white;">
+    <h2>Happy Birthday 🥳❤</h2>
+    <p>I hope on your special day you can become a better person 🎉❤ <br>
+        You are the best part of my life lovely❤ <br>
+        "I can never forget those moments of my life that I spend with you 💝".
+    </p></div>
+
+    <button onclick="nextStep()">Continue</button>
+  </div>
+
+  <div id="step11" class="section">
+    <img src="bai.gif" class="dancer circle-img">
+    <div style="background:black; padding:20px; border-bottom-left-radius:10px; border-top-right-radius: 10px; border: 1px solid white;">
+    <h2>Happy Level Up Day!! 🎉</h2></div>
+    <button style="background:red; color:white;" onclick="openReview()">❤ Send</button>
+
+  </div>
+
+<div id="reviewForm" class="section" style="display:none; flex-direction: column;">
+  <h2>🎈 Send Your Birthday Message</h2>
+  
+  <form id="reviewFormReal">
+    <textarea name="message" id="reviewMessage" placeholder="Write your sweet message here..." required
+      style="width: 80%; height: 150px; padding: 10px; border-radius: 10px;"></textarea>
+
+    <input type="text" name="name" id="senderName" placeholder="Your Name (optional)"
+      style="margin-top:10px; padding: 8px; border-radius: 10px; width: 80%;" />
+
+    <button type="submit"
+      style="margin-top: 15px; padding: 10px 20px; font-size: 16px; border: none; border-radius: 8px; background-color: green; color: white; cursor: pointer;">
+      ✅ Send
+    </button>
+  </form>
+
+  
+  <div id="successMessage" style="display:none; margin-top: 20px; background-color: #d4edda; color: #155724; padding: 15px; border-radius: 10px;">
+    🎉 Your message was sent successfully! Thank you ❤
+  </div>
+</div>
+
+
+  
+
+  <script>
+    let step = 1;
+    function nextStep() {
+      document.getElementById(`step${step}`).classList.remove('active');
+      step++;
+      const nextSection = document.getElementById(`step${step}`);
+      if (nextSection) {
+        nextSection.classList.add('active');
+      }
+    }
+
+    function nextStepWithName() {
+      const name = document.getElementById('nameInput').value || ' ';
+      document.getElementById('haiText').innerText = `Hai, ${name} ✨✨`;
+      document.getElementById('nameSpan').innerText = name;
+      nextStep();
+    }
+
+    let heartsClicked = 0;
+
+function heartClicked(heartNumber) {
+  const hearts = document.querySelectorAll("#hearts span");
+
+
+  hearts[heartNumber - 1].style.color = "red";
+
+  if (heartNumber > heartsClicked) {
+    heartsClicked = heartNumber;
+  }
+
+ 
+  if (heartsClicked === 4) {
+    document.getElementById(`step${step}`).classList.remove('active');
+    step++;
+    document.getElementById(`step${step}`).classList.add('active');
+  }
+}
+window.onload = function () {
+  const music = document.getElementById("bgMusic");
+  music.volume = 0.4;
+
+  
+  document.body.addEventListener("click", () => {
+    music.play().catch(() => {});
+  }, { once: true });
+};
+
+function openReview() {
+  document.getElementById('step11').classList.remove('active');
+  document.getElementById('reviewForm').style.display = 'flex';
+}
+
+document.querySelector('button[style*="background:red"]').addEventListener('click', function () {
+  document.getElementById('step11').classList.remove('active');
+  document.getElementById('reviewForm').style.display = 'flex';
+});
+
+document.querySelector('button[style*="background:red"]').addEventListener('click', function () {
+  document.getElementById('step11').classList.remove('active');
+  document.getElementById('reviewForm').style.display = 'flex';
+});
+
+ document.getElementById("reviewFormReal").addEventListener("submit", function (e) {
+  e.preventDefault(); 
+
+  const message = document.getElementById("reviewMessage").value;
+  const name = document.getElementById("senderName").value;
+
+  fetch("https://formspree.io/f/manjjjbe", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({
+      message: message,
+      name: name
+    })
+  })
+    .then(response => {
+      if (response.ok) {
+        document.getElementById("reviewFormReal").style.display = "none";
+        document.getElementById("successMessage").style.display = "block";
+      } else {
+        alert("❌ Failed to send message. Try again.");
+      }
+    })
+    .catch(error => {
+      alert("❌ Network error. Please try again later.");
+      console.error(error);
+    });
+});
+
+
+
+
+  </script>
+</body>
+</html>
